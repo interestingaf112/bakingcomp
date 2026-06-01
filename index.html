@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Baking Company | Tanur Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=front-cupcake">
+</head>
+<body class="home-page">
+  <div class="sky-bg" aria-hidden="true"></div>
+  <header class="site-shell">
+    <nav class="topbar">
+      <a class="brand" href="index.html">The Baking Company</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu">☰</button>
+      <div class="nav-links" data-nav>
+        <a href="about.html">About us</a>
+        <a href="products.html">Products</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="#visit">Visit</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Wishlist">♡</button>
+        <a class="cart-pill" href="checkout.html" aria-label="Cart">
+          🛒 <span data-cart-count>0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-panel site-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Tanur cafe · 4.7 Google rating</p>
+        <h1>CUP<br>CAKE!</h1>
+        <p class="hero-note">Premium cakes, pastries, coffee, and cozy cafe moments from ₹200-400.</p>
+        <button class="primary-btn" type="button" data-add-to-cart="signature-cupcake">Add to Cart <span>＋</span></button>
+      </div>
+      <img class="hero-cupcake" src="assets/hero-cupcake.png" alt="Pink chocolate cupcake with pistachio garnish">
+      <div class="hero-strip">
+        <button class="arrow-btn" type="button" aria-label="Previous product">‹</button>
+        <div>
+          <span>Thread Chicken</span>
+          <strong>₹260</strong>
+        </div>
+        <div class="active-item">
+          <span>Signature Cupcake</span>
+          <strong>₹240</strong>
+        </div>
+        <div>
+          <span>Korean Cheese Bun</span>
+          <strong>₹240</strong>
+        </div>
+        <button class="arrow-btn" type="button" aria-label="Next product">›</button>
+      </div>
+    </section>
+
+    <section class="home-band intro-band">
+      <div class="content-grid">
+        <div>
+          <p class="eyebrow">The Baking Company</p>
+          <h2>Premium bakes without breaking the bank.</h2>
+        </div>
+        <p>Welcome to a warm Tanur cafe for rich aromatic coffee, mouth-watering cakes, pastries, and sweet little pick-me-ups crafted with quality ingredients.</p>
+      </div>
+    </section>
+
+    <section class="home-band product-band">
+      <div class="section-heading">
+        <p class="eyebrow">Fresh counter</p>
+        <h2>Today’s bakery shelf</h2>
+      </div>
+      <div class="product-row" data-featured-products></div>
+    </section>
+
+    <section class="home-band story-band">
+      <div class="story-card">
+        <p class="eyebrow">Cozy cafe rhythm</p>
+        <h2>Quick coffee stop, relaxed get-together, or a box of cake for later.</h2>
+        <a class="secondary-link" href="about.html">Meet the bakery</a>
+      </div>
+      <div class="story-stats">
+        <span><strong>4.7</strong> Google rating</span>
+        <span><strong>29</strong> Google reviews</span>
+        <span><strong>₹200-400</strong> price per person</span>
+      </div>
+    </section>
+
+    <section class="home-band reviews-band">
+      <div class="section-heading">
+        <p class="eyebrow">Customer favourites</p>
+        <h2>People keep coming back for the fusion bites.</h2>
+      </div>
+      <div class="review-grid" data-review-grid></div>
+      <p class="review-note">Most-mentioned picks: Thread Chicken, Korean Cheese Bun, Umm Ali, Brownie, Loco Coco, Dragon Fizz, and customized cakes.</p>
+    </section>
+
+    <section class="home-band visit-band" id="visit">
+      <div>
+        <p class="eyebrow">Come by</p>
+        <h2>Tanur, Kerala</h2>
+        <p>Near Rainbow Gold and Diamonds, Tanur, Kerala 676302. Phone: 080757 16600. Hours: closed now, opens 3 PM Tue.</p>
+        <div class="visit-actions">
+          <a class="primary-btn text-btn" href="tel:08075716600">Call cafe</a>
+          <a class="secondary-link" href="https://www.google.com/maps/search/?api=1&query=The%20Baking%20Company%20Tanur%20Kerala%20676302" target="_blank" rel="noreferrer">Directions</a>
+        </div>
+      </div>
+      <a class="primary-btn text-btn" href="products.html">Order cafe treats</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>The Baking Company</span>
+    <span>Tanur cafe · cakes, pastries, coffee · ₹200-400</span>
+  </footer>
+  <script src="app.js?v=front-cupcake"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | The Baking Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=front-cupcake">
+</head>
+<body>
+  <div class="sky-bg" aria-hidden="true"></div>
+  <header class="site-shell">
+    <nav class="topbar">
+      <a class="brand" href="index.html">The Baking Company</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu">☰</button>
+      <div class="nav-links" data-nav>
+        <a href="about.html">About us</a>
+        <a href="products.html">Products</a>
+        <a href="checkout.html" aria-current="page">Checkout</a>
+        <a href="index.html#visit">Visit</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Wishlist">♡</button>
+        <a class="cart-pill" href="checkout.html" aria-label="Cart">🛒 <span data-cart-count>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-panel site-shell checkout-layout">
+    <section>
+      <p class="eyebrow">Secure dummy checkout</p>
+      <h1>Your cafe order</h1>
+      <div class="cart-list" data-cart-list></div>
+    </section>
+
+    <section class="checkout-card">
+      <form data-checkout-form>
+        <h2>Delivery details</h2>
+        <label>
+          Full name
+          <input name="name" type="text" placeholder="Aarav Sharma" required>
+        </label>
+        <label>
+          Mobile number
+          <input name="phone" type="tel" placeholder="98765 43210" required>
+        </label>
+        <label>
+          Delivery address
+          <textarea name="address" rows="4" placeholder="House no., street, city, pincode" required></textarea>
+        </label>
+
+        <h2>Payment</h2>
+        <div class="payment-options">
+          <label>
+            <input type="radio" name="payment" value="upi" checked>
+            Dummy UPI
+          </label>
+          <label>
+            <input type="radio" name="payment" value="cod">
+            Cash on delivery
+          </label>
+        </div>
+        <label data-upi-field>
+          UPI ID
+          <input name="upi" type="text" placeholder="thebakingcompany@upi" value="thebakingcompany@upi">
+        </label>
+
+        <div class="totals" data-cart-totals></div>
+        <button class="primary-btn checkout-btn" type="submit">Place dummy order</button>
+        <p class="api-status" data-api-status></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>The Baking Company</span>
+    <span>This checkout uses a dummy API simulation only.</span>
+  </footer>
+  <script src="app.js?v=front-cupcake"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | The Baking Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=front-cupcake">
+</head>
+<body>
+  <div class="sky-bg" aria-hidden="true"></div>
+  <header class="site-shell">
+    <nav class="topbar">
+      <a class="brand" href="index.html">The Baking Company</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu">☰</button>
+      <div class="nav-links" data-nav>
+        <a href="about.html">About us</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="index.html#visit">Visit</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Wishlist">♡</button>
+        <a class="cart-pill" href="checkout.html" aria-label="Cart">🛒 <span data-cart-count>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-panel site-shell">
+    <section class="catalog-head">
+      <div>
+      <p class="eyebrow">Cafe counter</p>
+      <h1>Pick your treat.</h1>
+      </div>
+      <p>All prices are in Indian rupees and sit around the ₹200-400 cafe range. Add a few demo treats, then checkout with dummy UPI or cash on delivery.</p>
+    </section>
+    <section class="catalog-grid" data-product-grid></section>
+  </main>
+
+  <footer class="site-footer">
+    <span>The Baking Company</span>
+    <span>Cakes, pastries, coffee, and cafe favourites.</span>
+  </footer>
+  <script src="app.js?v=front-cupcake"></script>
+</body>
+</html>
